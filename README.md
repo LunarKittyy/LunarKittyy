@@ -20,7 +20,7 @@ Favorite color: **rainbow**
 
 <img align="right" width="200" src="images/board.webp" alt="Luna's avatar, a blue cat with a spiky mane, sitting on a giant circuit board">
 
-- [Telescope](https://github.com/LunarKittyy/Telescope) - stream your Android phone's camera to a virtual webcam on Linux or Windows. bit overengineered, but that's the point, so you can do anything
+- [**Telescope**](https://github.com/LunarKittyy/Telescope) - my biggest, actively maintained project. streams your Android phone's camera to a virtual webcam on Linux or Windows. bit overengineered, but that's the point, so you can do anything
 - [machinechess](https://github.com/LunarKittyy/machinechess) - let LLMs fight in a match of chess, or play with one. just a warning that either option might lead to psychological damage from looking at what the AI does
 - [kisscut](https://github.com/LunarKittyy/kisscut) - a sticker sheet maker with auto arrangement, outlines and other cool stuff
 - [fetchquesttracker](https://github.com/LunarKittyy/fetchquesttracker) - a quest/item tracker web app with Firebase cloud sync I made for tracking how many olives I still have to feed to the chicken
