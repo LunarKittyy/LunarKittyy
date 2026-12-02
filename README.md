@@ -26,7 +26,7 @@ Favorite color: **rainbow**
 - [fetchquesttracker](https://github.com/LunarKittyy/fetchquesttracker) - a quest/item tracker web app with Firebase cloud sync I made for tracking how many olives I still have to feed to the chicken
 - [aseprite-compiler](https://github.com/LunarKittyy/aseprite-compiler) - a script that automates Aseprite compilation and install. hopefully still not broken
 
-I also maintain a fork of gendermodspigot, which adds Spigot support for Wilfire's female gender mod: [gendermodspigot-neo](https://github.com/LunarKittyy/gendermodspigot-neo)
+I also (*sometimes*) maintain a fork of gendermodspigot, which adds Spigot support for Wilfire's female gender mod: [gendermodspigot-neo](https://github.com/LunarKittyy/gendermodspigot-neo)
 
 <br clear="right">
 
